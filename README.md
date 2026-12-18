@@ -1,29 +1,16 @@
-# Hi 👋, I'm Caio Ikegami
+# Hi, I'm Caio Ikegami
 
-### A passionate developer
+**Frontend-focused full stack developer** from São José dos Campos, Brazil. I build and ship web products with **React, JavaScript and Node.js** — mainly frontend, with serverless backends when the product needs it.
 
-My portfolio here: <a href="https://caioikegami.github.io/caio-portfolio-react/" target="_blank">Portfólio</a>
-
-- 🔭 I'm currently working on **DevBurguer**
-
-- 🌱 I'm currently learning **Node and React**
-
-- 👯 I'm looking to collaborate on **Share my projects**
-
-- 🤝 I'm looking for help with **Learning about Back-end projects**
-
-- 📫 How to reach me **cikegami@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/caioikegami" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="caioikegami" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/caioikegamiferreira/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/caioikegamiferreira/" height="30" width="40" /></a>
-<a href="https://instagram.com/eucaioikegami" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/@eucaioikegami" height="30" width="40" /></a>
-<a href="https://youtube.com/caioikegami" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/caioikegami" height="30" width="40" /></a>
-</p>
+- 🚀 Delivering for clients since Aug 2025 through **IkeTech**: 10+ responsive websites (Lighthouse 80+) and an AI-powered sales-training platform launched in the US with over R$15k in sales
+- 🧩 Main stack: React · JavaScript ES6+ · Node.js serverless · Tailwind CSS · REST APIs & webhooks · Supabase/PostgreSQL · Stripe/Pix
+- 🍔 Also built **DevBurguer**, a full stack ordering app with Node.js API, **MongoDB** and **Docker**
+- 🎸 Built **Guitar Dojo**, an interactive music-practice tool, and I produce my own music
+- 🌱 Currently deepening **TypeScript** and studying **mobile development**
+- 💼 Open to remote frontend/full stack roles
+- 📫 cikegami@gmail.com · [Portfolio](https://caio-ikegami-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/caioikegamiferreira) · [IkeTech](https://iketech.dev.br)
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=caioikegami&" alt="caioikegami" /></p>
-
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,js,ts,nodejs,html,css,tailwind,vite,git,supabase,postgres,mongodb,docker,figma" alt="React, JavaScript, TypeScript, Node.js, HTML5, CSS3, Tailwind, Vite, Git, Supabase, PostgreSQL, MongoDB, Docker, Figma" />
+</p>
